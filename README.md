@@ -16,6 +16,11 @@ macOS apps along with what sets each apart
 | [sublime text](https://www.sublimetext.com/) | the best text editor i've ever used in my life, true north-star of all text editors |
 | [zed](https://zed.dev/) | the second best text editor after sublime text, crafted for speed |
 
+## Application Launchers
+| Name | Short brief |
+| --- | --- |
+| [tinycast](https://github.com/abue-ammar/tinycast) | the best launcher and replacement for Apple's Spotlight, fast, lightweight and just enough |
+
 ## Agentic Coding (CLI focused)
 
 | Name | Short brief |
@@ -27,6 +32,7 @@ macOS apps along with what sets each apart
 ## Coding Agents (GUI focused)
 | Name | Short brief |
 | --- | --- |
+| [antigravity](https://antigravity.google/) | for engineers, it is the most reliable agentic coder out there; gemini 4 neon extra high, remote-control, great value as part of Google AI Ultra at INR 6,500/month (5x) |
 | [claude](https://claude.com/download) | the best agentic coding software out there, remote-control, cloud sessions, curated plugins |
 | [chatgpt](https://chatgpt.com/download/) | commercial open-source agent, good alternative to claude code, token-efficient coding agents |
 | [amp](https://ampcode.com/app) | multi-player collab dev environment and coding agent, orb/cloud-focused, thoughtful & superb design; web, android & ios apps |
@@ -37,6 +43,7 @@ macOS apps along with what sets each apart
 ## Personal and proactive agents
 | Name | Short brief |
 | --- | --- |
+| [claude duet](https://claude.com/product/claude-duet) | anthropic's proactive agent, would wait another month before migrating from another app |
 | [grok bot](https://x.ai/bot) | best commercial app for proactive agents, bots share a cloud desktop with virtual window manager, team bots create slack apps, orchestrates cursor cloud sessions |
 
 ## Utility Tools
