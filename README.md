@@ -45,6 +45,7 @@ macOS apps along with what sets each apart
 | --- | --- |
 | [claude duet](https://claude.com/product/claude-duet) | anthropic's proactive agent, would wait another month before migrating from another app |
 | [grok bot](https://x.ai/bot) | best commercial app for proactive agents, bots share a cloud desktop with virtual window manager, team bots create slack apps, orchestrates cursor cloud sessions |
+| [ReMynd](https://remyndai.com) | macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support |
 
 ## Utility Tools
 
