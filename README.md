@@ -54,6 +54,7 @@ macOS apps along with what sets each apart
 | [keepingyouawake](https://keepingyouawake.app/) | prevent your Mac from going to sleep for any duration |
 | [better shot](https://github.com/KartikLabhshetwar/better-shot) | best OSS app for Screenshots & screen recording on Mac |
 | [handy](https://github.com/cjpais/handy) | best speech-to-text OSS app for Mac, fully offline, good enough and live transcribe |
+| [Take Dictation](https://takedictation.com/download) | Paid Mac utility for on-device English dictation at the cursor with configurable text cleanup. |
 | [monitorcontrol](https://github.com/MonitorControl/MonitorControl#readme) | Control your external display's brightness and contrast, supports DDC and native Apple protocols |
 | [headlamp](https://github.com/kubernetes-sigs/headlamp) | the single most user-friendly interface to manage kubernetes clusters |
 | [httpie](https://github.com/httpie/desktop) | beautifully designed, simple and intuitive app for humans to test APIs, REST and GraphQL |
